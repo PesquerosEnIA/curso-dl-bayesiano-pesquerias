@@ -1,0 +1,26 @@
+# Curso: Deep Learning y Redes Bayesianas para Sostenibilidad Pesquera
+# Dependencias del curso
+
+# Ciencia de datos basica
+numpy>=1.24.0
+pandas>=2.0.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter
+jupyter>=1.0.0
+notebook>=7.0.0
+ipywidgets>=8.0.0
+
+# Machine Learning
+scikit-learn>=1.3.0
+
+# Deep Learning
+torch>=2.0.0
+
+# Redes Bayesianas
+pgmpy>=0.1.23
+
+# Utilidades
+tqdm>=4.65.0
+pyyaml>=6.0.0
