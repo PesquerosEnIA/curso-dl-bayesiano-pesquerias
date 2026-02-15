@@ -1,4 +1,6 @@
-# Bibliografia y Recursos Recomendados
+# 📚 Bibliografía y Recursos Recomendados
+
+> 🐟 **Pesqueros en IA** — Inteligencia Artificial para el Mar del Mañana
 
 ## Libros
 
@@ -137,4 +139,9 @@
 
 ---
 
-*Esta lista se actualiza periodicamente. Sugerencias bienvenidas via Issues.*
+*Esta lista se actualiza periódicamente. Sugerencias bienvenidas vía [Issues](https://github.com/PesquerosEnIA/curso-dl-bayesiano-pesquerias/issues).*
+
+---
+
+Hecho con 🐟 por la comunidad **Pesqueros en IA**  
+Desarrollado por [Ariel Luján Giamportone](https://www.linkedin.com/in/agiamportone/)

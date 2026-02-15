@@ -1,94 +1,121 @@
-# Curso: Deep Learning y Redes Bayesianas para Sostenibilidad Pesquera
+<p align="center">
+  <strong>🐟 Pesqueros en IA</strong><br>
+  <em>Inteligencia Artificial para el Mar del Mañana</em>
+</p>
 
-![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Status](https://img.shields.io/badge/Status-En%20Desarrollo-yellow.svg)
+# 📚 Curso: Deep Learning y Redes Bayesianas para Sostenibilidad Pesquera
 
-Bienvenido al curso de la comunidad **Pesqueros en IA**.
+[![Python](https://img.shields.io/badge/Python-3.9+-059669.svg)](https://python.org)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.0+-3B82F6.svg)](https://pytorch.org)
+[![pgmpy](https://img.shields.io/badge/pgmpy-0.1.23+-059669.svg)](https://pgmpy.org)
+[![License](https://img.shields.io/badge/License-MIT-059669.svg)](LICENSE)
+[![Status](https://img.shields.io/badge/Status-Completo-F97316.svg)](https://github.com/PesquerosEnIA/curso-dl-bayesiano-pesquerias)
+[![Comunidad](https://img.shields.io/badge/Comunidad-Pesqueros%20en%20IA-059669.svg)](https://www.linkedin.com/company/110746012/)
 
-Este curso te ensenara a aplicar tecnicas de Machine Learning modernas para predecir la sostenibilidad de operaciones pesqueras, incluyendo **Redes Bayesianas** para modelado causal y **Redes Neuronales Bayesianas (BNN)** para cuantificar incertidumbre en las predicciones.
+> 🐟 **Pesqueros en IA** — Inteligencia Artificial para el Mar del Mañana
 
----
+**Bienvenido al curso de la comunidad Pesqueros en IA.** 🎓
 
-## Objetivos del Curso
+Este curso te enseñará a aplicar técnicas de Aprendizaje Automático modernas para predecir la sostenibilidad de operaciones pesqueras, incluyendo **Redes Bayesianas** para modelado causal y **Redes Neuronales Bayesianas (BNN)** para cuantificar incertidumbre en las predicciones.
 
-Al finalizar este curso, seras capaz de:
-
-1. **Analizar datos pesqueros** con Python (Pandas, NumPy, Matplotlib)
-2. **Construir redes bayesianas** para entender relaciones causales entre variables
-3. **Implementar redes neuronales** con PyTorch para clasificacion
-4. **Cuantificar incertidumbre** usando Redes Neuronales Bayesianas (BNN)
-5. **Evaluar modelos** con metricas apropiadas (accuracy, precision, recall, AUC)
-6. **Interpretar resultados** para toma de decisiones en gestion pesquera
-
----
-
-## Estructura del Curso
-
-| Modulo | Tema | Duracion | Nivel |
-|--------|------|----------|-------|
-| 1 | Introduccion | 1 semana | Basico |
-| 2 | Analisis Exploratorio de Datos | 1 semana | Basico |
-| 3 | Redes Bayesianas | 2 semanas | Intermedio |
-| 4 | Deep Learning Basico | 2 semanas | Intermedio |
-| 5 | Redes Neuronales Bayesianas | 2 semanas | Avanzado |
-| 6 | Proyecto Final | 2 semanas | Avanzado |
-
-**Duracion total:** 10 semanas (2-3 horas por semana)
+**No importa tu nivel de experiencia técnica** — el curso está diseñado para que cualquier profesional del sector pesquero pueda seguirlo paso a paso.
 
 ---
 
-## Contenido por Modulo
+## 🎯 Objetivos del Curso
 
-### Modulo 1: Introduccion
-- Bienvenida y objetivos del curso
-- Repaso de Python para ciencia de datos
-- Introduccion a datos pesqueros y sostenibilidad
+Al finalizar este curso, serás capaz de:
 
-### Modulo 2: Analisis Exploratorio de Datos (EDA)
-- Carga y limpieza de datos
-- Visualizacion de datos pesqueros
-- Estadistica descriptiva y correlaciones
-
-### Modulo 3: Redes Bayesianas
-- Fundamentos de probabilidad y teorema de Bayes
-- Grafos Aciclicos Dirigidos (DAG)
-- Inferencia bayesiana con pgmpy
-- Aplicacion: Red de sostenibilidad pesquera
-
-### Modulo 4: Deep Learning Basico
-- Introduccion a redes neuronales
-- PyTorch: tensores, autograd, nn.Module
-- Clasificacion de sostenibilidad con MLP
-- Evaluacion de modelos
-
-### Modulo 5: Redes Neuronales Bayesianas (BNN)
-- Por que importa la incertidumbre en ML
-- Teoria de BNN y MC Dropout
-- Implementacion de BNN con PyTorch
-- Interpretacion de intervalos de confianza
-
-### Modulo 6: Proyecto Final
-- Proyecto integrador completo
-- Predecir sostenibilidad de una nueva region pesquera
+1. 📊 **Analizar datos pesqueros** con Python (Pandas, NumPy, Matplotlib)
+2. 🔗 **Construir redes bayesianas** para entender relaciones causales entre variables
+3. 🧠 **Implementar redes neuronales** con PyTorch para clasificación
+4. 📈 **Cuantificar incertidumbre** usando Redes Neuronales Bayesianas (BNN)
+5. ✅ **Evaluar modelos** con métricas apropiadas (accuracy, precision, recall, AUC)
+6. 🐟 **Interpretar resultados** para toma de decisiones en gestión pesquera
 
 ---
 
-## Prerequisitos
+## 👥 ¿Para quién es este curso?
 
-### Conocimientos necesarios:
-- **Python basico:** variables, funciones, loops, listas, diccionarios
-- **Algebra lineal basica:** vectores, matrices (conceptos)
-- **Estadistica descriptiva:** media, mediana, desviacion estandar
+- 🎓 **Estudiantes** de ingeniería pesquera, ciencias del mar o biología marina
+- 🔬 **Investigadores** en recursos marinos y acuicultura
+- 🚢 **Profesionales del sector** pesquero que quieran incorporar IA a su trabajo
+- 💻 **Desarrolladores** interesados en Blue Tech y economía azul
 
-### No necesitas saber:
+### ✅ Conocimientos necesarios
+
+- **Python básico:** variables, funciones, loops, listas, diccionarios
+- **Álgebra lineal básica:** vectores, matrices (conceptos)
+- **Estadística descriptiva:** media, mediana, desviación estándar
+
+### ❌ No necesitas saber
+
 - Machine Learning previo
 - Deep Learning
 - Redes Bayesianas
 
 ---
 
-## Instalacion
+## 📚 Estructura del Curso
+
+| Módulo | Tema | Notebooks | Duración | Nivel |
+|--------|------|-----------|----------|-------|
+| 1 | Introducción | 3 | 1 semana | 🟢 Principiante |
+| 2 | Análisis Exploratorio de Datos | 3 | 1 semana | 🟢 Principiante |
+| 3 | Redes Bayesianas | 4 | 2 semanas | 🟡 Intermedio |
+| 4 | Deep Learning Básico | 4 | 2 semanas | 🟡 Intermedio |
+| 5 | Redes Neuronales Bayesianas | 4 | 2 semanas | 🔴 Avanzado |
+| 6 | Proyecto Final | 1 (+solución) | 2 semanas | 🔴 Avanzado |
+
+**⏱️ Duración total:** 10 semanas (2-3 horas por semana)  
+**📓 Total de notebooks:** 19 de contenido + 5 cuadernos de ejercicios + 1 solución
+
+---
+
+## 📖 Contenido por Módulo
+
+### Módulo 1: Introducción 🟢
+- `01_bienvenida_y_objetivos.ipynb` — Bienvenida y objetivos del curso
+- `02_python_para_datos.ipynb` — Repaso de Python para ciencia de datos
+- `03_datos_pesqueros.ipynb` — Introducción a datos pesqueros y sostenibilidad
+
+### Módulo 2: Análisis Exploratorio de Datos (EDA) 🟢
+- `01_carga_y_limpieza.ipynb` — Carga y limpieza de datos
+- `02_visualizacion.ipynb` — Visualización de datos pesqueros
+- `03_estadistica_descriptiva.ipynb` — Estadística descriptiva y correlaciones
+
+### Módulo 3: Redes Bayesianas 🟡
+- `01_probabilidad_y_bayes.ipynb` — Fundamentos de probabilidad y teorema de Bayes
+- `02_estructura_dag.ipynb` — Grafos Acíclicos Dirigidos (DAG)
+- `03_inferencia_bayesiana.ipynb` — Inferencia bayesiana con pgmpy
+- `04_aplicacion_pesquera.ipynb` — 🐟 Aplicación: Red de sostenibilidad pesquera
+
+### Módulo 4: Deep Learning Básico 🟡
+- `01_intro_redes_neuronales.ipynb` — Introducción a redes neuronales
+- `02_pytorch_basico.ipynb` — PyTorch: tensores, autograd, nn.Module
+- `03_clasificacion_sostenibilidad.ipynb` — Clasificación de sostenibilidad con MLP
+- `04_evaluacion_modelos.ipynb` — Evaluación y comparación de modelos
+
+### Módulo 5: Redes Neuronales Bayesianas (BNN) 🔴
+- `01_incertidumbre_en_ml.ipynb` — Por qué importa la incertidumbre en ML
+- `02_bnn_teoria.ipynb` — Teoría de BNN y MC Dropout
+- `03_bnn_implementacion.ipynb` — Implementación de BNN con PyTorch
+- `04_interpretacion_resultados.ipynb` — Interpretación de intervalos de confianza
+
+### Módulo 6: Proyecto Final 🔴
+- `01_proyecto_integrador.ipynb` — Proyecto integrador completo (template para el alumno)
+- `soluciones/proyecto_solucion.ipynb` — Solución de referencia
+
+### 📝 Ejercicios (uno por módulo)
+- `ejercicios/ejercicios_modulo_01.ipynb` — NumPy, Pandas y visualización básica
+- `ejercicios/ejercicios_modulo_02.ipynb` — EDA: outliers, correlaciones, dashboards
+- `ejercicios/ejercicios_modulo_03.ipynb` — Probabilidad, DAGs, pgmpy e inferencia
+- `ejercicios/ejercicios_modulo_04.ipynb` — MLP, hiperparámetros, sobreajuste, métricas
+- `ejercicios/ejercicios_modulo_05.ipynb` — MC Dropout, incertidumbre, decisiones
+
+---
+
+## ⚙️ Instalación
 
 ### 1. Clonar el repositorio
 
@@ -121,86 +148,172 @@ pip install -r requirements.txt
 jupyter notebook
 ```
 
----
-
-## Como usar este curso
-
-### Recomendaciones:
-
-1. **Sigue el orden de los modulos** - Cada modulo construye sobre el anterior
-2. **Ejecuta todo el codigo** - No solo leas, experimenta modificando valores
-3. **Completa los ejercicios** - Estan en la carpeta `ejercicios/`
-4. **Toma notas** - Agrega celdas markdown con tus observaciones
-5. **Pregunta en la comunidad** - Usa los issues de GitHub o el canal de Discord
-
-### Estructura de cada notebook:
-
-```
-1. Objetivos de aprendizaje
-2. Conceptos teoricos (con ejemplos)
-3. Codigo paso a paso
-4. Ejercicios practicos
-5. Resumen y proximos pasos
-```
+¡Y listo! Abre el primer notebook: `modulo_01_introduccion/01_bienvenida_y_objetivos.ipynb` 🚀
 
 ---
 
-## Datos utilizados
+## 🗂️ Estructura del Repositorio
 
-Este curso utiliza **datos sinteticos** basados en patrones reales de la industria pesquera. No necesitas descargar datos externos.
+```
+curso-dl-bayesiano-pesquerias/
+├── README.md
+├── requirements.txt
+├── data/
+│   └── utils.py                          # Generación de datos sintéticos
+├── modulo_01_introduccion/
+│   ├── 01_bienvenida_y_objetivos.ipynb
+│   ├── 02_python_para_datos.ipynb
+│   └── 03_datos_pesqueros.ipynb
+├── modulo_02_analisis_exploratorio/
+│   ├── 01_carga_y_limpieza.ipynb
+│   ├── 02_visualizacion.ipynb
+│   └── 03_estadistica_descriptiva.ipynb
+├── modulo_03_redes_bayesianas/
+│   ├── 01_probabilidad_y_bayes.ipynb
+│   ├── 02_estructura_dag.ipynb
+│   ├── 03_inferencia_bayesiana.ipynb
+│   └── 04_aplicacion_pesquera.ipynb
+├── modulo_04_deep_learning/
+│   ├── 01_intro_redes_neuronales.ipynb
+│   ├── 02_pytorch_basico.ipynb
+│   ├── 03_clasificacion_sostenibilidad.ipynb
+│   └── 04_evaluacion_modelos.ipynb
+├── modulo_05_redes_bayesianas_profundas/
+│   ├── 01_incertidumbre_en_ml.ipynb
+│   ├── 02_bnn_teoria.ipynb
+│   ├── 03_bnn_implementacion.ipynb
+│   └── 04_interpretacion_resultados.ipynb
+├── modulo_06_proyecto_final/
+│   ├── 01_proyecto_integrador.ipynb
+│   └── soluciones/
+│       └── proyecto_solucion.ipynb
+├── ejercicios/
+│   ├── ejercicios_modulo_01.ipynb
+│   ├── ejercicios_modulo_02.ipynb
+│   ├── ejercicios_modulo_03.ipynb
+│   ├── ejercicios_modulo_04.ipynb
+│   └── ejercicios_modulo_05.ipynb
+└── recursos/
+    ├── glosario.md
+    ├── bibliografia.md
+    └── faq.md
+```
 
-### Variables principales:
+---
 
-| Variable | Descripcion | Unidad |
+## 🚀 Cómo usar este curso
+
+### Recomendaciones
+
+1. **Sigue el orden de los módulos** — Cada módulo construye sobre el anterior
+2. **Ejecuta todo el código** — No solo leas, experimenta modificando valores
+3. **Completa los ejercicios** — Están en la carpeta `ejercicios/` (uno por módulo)
+4. **Toma notas** — Agrega celdas markdown con tus observaciones
+5. **Haz el proyecto final** — En `modulo_06_proyecto_final/` tienes el template; la solución está disponible si te trabas
+
+### Estructura de cada notebook
+
+```
+1. 🎯 Objetivos de aprendizaje
+2. 📖 Conceptos teóricos (con ejemplos)
+3. 💻 Código paso a paso
+4. ✏️ Ejercicios prácticos
+5. 📋 Resumen y próximos pasos
+```
+
+---
+
+## 📊 Datos utilizados
+
+Este curso utiliza **datos sintéticos** generados por `data/utils.py`, basados en patrones reales de la industria pesquera. No necesitas descargar datos externos.
+
+### Variables principales
+
+| Variable | Descripción | Unidad |
 |----------|-------------|--------|
-| SST_C | Temperatura superficial del mar | Celsius |
-| Salinity_ppt | Salinidad | Partes por mil |
-| Chlorophyll_mg_m3 | Clorofila-a | mg/m3 |
-| Fleet_Size | Tamano de la flota | Embarcaciones |
+| SST_C | Temperatura superficial del mar | °C |
+| Salinity_ppt | Salinidad | ppt |
+| Chlorophyll_mg_m3 | Clorofila-a | mg/m³ |
+| pH | pH del agua | — |
+| Fleet_Size | Tamaño de la flota | Embarcaciones |
 | Fishing_Effort_hours | Esfuerzo pesquero | Horas |
-| CPUE | Captura por unidad de esfuerzo | ton/hora |
+| Fuel_Consumption_L | Consumo de combustible | Litros |
+| Fish_Price_USD_ton | Precio del pescado | USD/ton |
+| Fuel_Price_USD_L | Precio del combustible | USD/L |
+| Operating_Cost_USD | Costo operativo | USD |
+| CPUE | Captura por Unidad de Esfuerzo | ton/hora |
 | Sustainable | Variable objetivo (0/1) | Binaria |
 
----
-
-## Recursos adicionales
-
-- `recursos/glosario.md` - Definiciones de terminos tecnicos
-- `recursos/bibliografia.md` - Referencias y lecturas recomendadas
-- `recursos/faq.md` - Preguntas frecuentes
+> 💡 **¿Qué es CPUE?** La Captura Por Unidad de Esfuerzo es uno de los indicadores más importantes en gestión pesquera. Mide la eficiencia de la pesca y sirve como proxy del estado del stock.
 
 ---
 
-## Contribuir
+## 📚 Recursos adicionales
 
-Este curso es de codigo abierto. Si encuentras errores o quieres mejorar el contenido:
+- 📖 [`recursos/glosario.md`](recursos/glosario.md) — Definiciones de términos técnicos (ML, estadística, pesquerías)
+- 📑 [`recursos/bibliografia.md`](recursos/bibliografia.md) — Referencias y lecturas recomendadas
+- ❓ [`recursos/faq.md`](recursos/faq.md) — Preguntas frecuentes
+
+---
+
+## 🔗 Proyecto relacionado
+
+Este curso está basado en el proyecto de investigación [Fisheries Sustainability MLOps](https://github.com/arielgiamportone/fisheries-sustainability-mlops), un sistema MLOps end-to-end de Redes Bayesianas y Deep Learning para sostenibilidad pesquera desarrollado por Ariel Luján Giamportone.
+
+---
+
+## 🤝 Contribuir
+
+¡Las contribuciones son bienvenidas! Este curso es de código abierto y lo construimos entre todos.
 
 1. Abre un **Issue** describiendo el problema o mejora
 2. Haz un **Fork** del repositorio
 3. Crea una **rama** con tus cambios
-4. Envia un **Pull Request**
+4. Envía un **Pull Request**
+
+### Puedes ayudar con
+
+- 🐛 Reportar errores en notebooks
+- 📝 Mejorar explicaciones
+- 🌐 Traducir contenido
+- 💡 Proponer nuevos ejercicios
+- 🐟 Agregar casos de uso del sector pesquero
 
 ---
 
-## Licencia
+## 📜 Licencia
 
-Este proyecto esta bajo la licencia MIT. Ver `LICENSE` para mas detalles.
-
----
-
-## Creditos
-
-- **Comunidad:** [Pesqueros en IA](https://github.com/PesquerosEnIA)
-- **Autor:** Ariel Giamportone
-- **Basado en:** Proyecto [fisheries-sustainability-mlops](https://github.com/arielgiamportone/fisheries-sustainability-mlops)
+Este proyecto está bajo la licencia MIT. Ver `LICENSE` para más detalles.
 
 ---
 
-## Contacto
+## 👥 Comunidad
 
-- **GitHub:** https://github.com/PesquerosEnIA
-- **Issues:** https://github.com/PesquerosEnIA/curso-dl-bayesiano-pesquerias/issues
+<p align="center">
+  <strong>Hecho con 🐟 por la comunidad Pesqueros en IA</strong><br>
+  <em>Inteligencia Artificial para el Mar del Mañana</em>
+</p>
+
+| | |
+|---|---|
+| 🐟 **Comunidad** | [Pesqueros en IA](https://www.linkedin.com/company/110746012/) — [GitHub](https://github.com/PesquerosEnIA) |
+| 👤 **Fundador y Autor** | Ing. Ariel Luján Giamportone — [LinkedIn](https://www.linkedin.com/in/agiamportone/) · [GitHub](https://github.com/arielgiamportone) |
+| 📧 **Contacto** | [Issues del repositorio](https://github.com/PesquerosEnIA/curso-dl-bayesiano-pesquerias/issues) |
 
 ---
 
-*Hecho con carino para la comunidad pesquera hispanohablante.*
+<p align="center">
+  <a href="https://www.linkedin.com/company/110746012/">LinkedIn Pesqueros en IA</a> •
+  <a href="https://github.com/PesquerosEnIA">GitHub Pesqueros en IA</a> •
+  <a href="https://www.linkedin.com/in/agiamportone/">LinkedIn del Autor</a>
+</p>
+
+<p align="center">
+  <strong>#PesquerosEnIA</strong> · #InteligenciaArtificial · #PescaSostenible · #DataScience · #BlueEconomy
+</p>
+
+---
+
+*Hecho con 🐟 por la comunidad **Pesqueros en IA** para la comunidad pesquera hispanohablante.*
+
+*Última actualización: Febrero 2026*

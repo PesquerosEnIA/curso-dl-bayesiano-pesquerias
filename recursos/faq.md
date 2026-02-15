@@ -1,4 +1,6 @@
-# Preguntas Frecuentes (FAQ)
+# ❓ Preguntas Frecuentes (FAQ)
+
+> 🐟 **Pesqueros en IA** — Inteligencia Artificial para el Mar del Mañana
 
 ## Instalacion y Configuracion
 
@@ -262,4 +264,9 @@ Abre un Issue en GitHub con:
 
 ---
 
-*Ultima actualizacion: Febrero 2025*
+*Última actualización: Febrero 2026*
+
+---
+
+Hecho con 🐟 por la comunidad **Pesqueros en IA**  
+Desarrollado por [Ariel Luján Giamportone](https://www.linkedin.com/in/agiamportone/)

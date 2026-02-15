@@ -1,4 +1,6 @@
-# Glosario de Terminos
+# 📖 Glosario de Términos
+
+> 🐟 **Pesqueros en IA** — Inteligencia Artificial para el Mar del Mañana
 
 ## A
 
