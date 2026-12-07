@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: software
+title: "Curso: Deep Learning y Redes Bayesianas para Sostenibilidad Pesquera"
+abstract: >-
+  Curso abierto de la comunidad Pesqueros en IA: análisis exploratorio, redes bayesianas, deep learning y redes bayesianas profundas aplicados a pesquerías, con ejercicios y proyecto final.
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+license: MIT
+repository-code: "https://github.com/PesquerosEnIA/curso-dl-bayesiano-pesquerias"
+keywords:
+  - "fisheries"
+  - "education"
+  - "Bayesian networks"
+  - "deep learning"
+  - "Pesqueros en IA"
